@@ -5,8 +5,8 @@
 - Name: apu-event-guide (working folder name; product = personal monthly spending tracker)
 - Build shape: Browser-local tool
 - Shape confirmation: Confirmed
-- Current KDBM Lite stage: Check
-- Current phase: Check (review complete)
+- Current KDBM Lite stage: Shipped
+- Current phase: Shipped (proof captured)
 - Current work card: `work-cards/07-github-vercel-proof.md`
 
 ## Completed work cards
@@ -18,6 +18,7 @@
 - [x] 04 Update and Delete Item
 - [x] 05 LocalStorage Save and Refresh
 - [x] 06 Review and Fix
+- [x] 07 GitHub and Vercel Proof
 - [ ] 02 Static Layout
 - [ ] 03 Add Item
 - [ ] 04 Update and Delete Item
@@ -35,7 +36,16 @@
 
 ## In progress
 
-- [ ] 07 GitHub and Vercel Proof — review passed; awaiting learner `GitHub` go-ahead
+- None — project shipped
+
+## Ship / proof result
+
+- Stage: Shipped
+- Proof level: Strong (live Vercel URL + GitHub URL)
+- Live URL: https://money-spending-tracker-five.vercel.app/ (HTTP 200, serves app bundle)
+- Repo: https://github.com/Leoneal07/Money-Spending-Tracker (branch `main`, commit 51d4eea)
+- Vercel project: https://vercel.com/test123-1c13/money-spending-tracker
+- Build settings: Vite preset, `npm run build`, output `dist`
 
 ## Work card 06 result — Review Mirror: PASS
 
@@ -116,4 +126,4 @@
 
 ## Next instruction for AI
 
-Build + Check complete; Review Mirror = PASS with one small fix applied (explicit `commit()` save path). Next: Work Card 07 (`work-cards/07-github-vercel-proof.md`) — GitHub push + Vercel deploy. Awaiting learner `GitHub` to proceed.
+Project shipped. All 8 work cards complete; live at https://money-spending-tracker-five.vercel.app/ and repo at https://github.com/Leoneal07/Money-Spending-Tracker. Optional later scope (see `project-brief.md` Later): category chart, month switching, budgets.
