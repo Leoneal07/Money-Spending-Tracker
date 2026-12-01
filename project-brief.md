@@ -46,8 +46,8 @@ Log a spending item and see this month's total plus a category breakdown. That i
 
 ### Later
 
-- Edit and delete an entry.
-- A simple category chart.
+- ~~Edit and delete an entry.~~ (done in v1)
+- A simple category chart. (chosen as next enhancement)
 - Month switching / past months.
 - Budgets or goals.
 
