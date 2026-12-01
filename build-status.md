@@ -19,6 +19,7 @@
 - [x] 05 LocalStorage Save and Refresh
 - [x] 06 Review and Fix
 - [x] 07 GitHub and Vercel Proof
+- [x] 08 Category Chart (enhancement)
 - [ ] 02 Static Layout
 - [ ] 03 Add Item
 - [ ] 04 Update and Delete Item
@@ -46,6 +47,12 @@
 - Repo: https://github.com/Leoneal07/Money-Spending-Tracker (branch `main`, commit 51d4eea)
 - Vercel project: https://vercel.com/test123-1c13/money-spending-tracker
 - Build settings: Vite preset, `npm run build`, output `dist`
+
+## Enhancement 08 — Category chart
+
+- Horizontal bars per category in `MonthSummary`, width = share of the largest category, accent-only color, respects reduced motion
+- No new library, data type, or storage change; build + lint pass
+- Commit `1f6e2c5` pushed to `main` — Vercel redeploys automatically
 
 ## Work card 06 result — Review Mirror: PASS
 
